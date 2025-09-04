@@ -1,0 +1,482 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "bannervideo_dUCh3F": {
+      "type": "bannervideo",
+      "custom_css": [
+        ".banner-video {margin-bottom: 40px;}",
+        ".video-wrapper {-webkit-filter: brightness(0.49);}",
+        ".heading-image {display: block; margin: 0 auto; max-width: 300px; margin-top: 85px; margin-bottom: 25px; opacity: 0.7; animation: fadeIn 2s ease-in-out;}",
+        ".hero-btn {width: auto; border-radius: 5px; margin-top: 20px;}",
+        "@media (max-width: 768px) {.overlay h2 {margin: 0 auto; font-size: 1.5em; max-width: 85%; margin-top: 45px; }}",
+        "@media (max-width: 768px) {.hero-btn, .heading-image {display: none; }}"
+      ],
+      "settings": {
+        "vimeo_video_id": "1002316485",
+        "heading": "Roasted with love in Encinitas Ca.",
+        "subheading": "",
+        "button_link": "shopify://collections/coffee",
+        "button_text": "Order Now"
+      }
+    },
+    "collection_list_nw9nyc": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_YVmkmF": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "coffee",
+            "custom_image": "shopify://shop_images/Loft_Cofeee_PAGEEE.png",
+            "custom_title": "View Coffee"
+          }
+        },
+        "featured_collection_7M6w8r": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "tea",
+            "custom_image": "shopify://shop_images/teaaaa.png",
+            "custom_title": "View Tea"
+          }
+        },
+        "featured_collection_bKpeXM": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "merchandise",
+            "custom_image": "shopify://shop_images/DSC00504.png",
+            "custom_title": "View Merch"
+          }
+        },
+        "featured_collection_enCnya": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "gift-cards",
+            "custom_image": "shopify://shop_images/1ead993314dffce93f1aae623d15276f_c72d7a93-f32d-439a-85d7-6fd764dd7e47.png",
+            "custom_title": "View Gift Cards"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_YVmkmF",
+        "featured_collection_7M6w8r",
+        "featured_collection_bKpeXM",
+        "featured_collection_enCnya"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "CATEGORIES",
+        "subtitle": "",
+        "heading_size": "h2",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "full_width": false,
+        "enable_section_box_layout": false,
+        "enable_desktop_slider": false,
+        "color_scheme": "inverse",
+        "show_view_all": false,
+        "collection_card_show_title": true,
+        "show_products_count": false,
+        "columns_tablet": "2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "518b8ced-997b-408e-84d5-64fe5082a6a1": {
+      "type": "slideshow",
+      "blocks": {
+        "template--18627972890925__518b8ced-997b-408e-84d5-64fe5082a6a1-168102112962a89f2d-1": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Header_image_3.jpg",
+            "badge_label": "",
+            "heading": "Subscribe",
+            "text": "and never run out of coffee again",
+            "hide_text_on_mobile": false,
+            "button_label": "Subscribe",
+            "price": "",
+            "link": "",
+            "button_style": "primary",
+            "box_align": "middle-right",
+            "text_alignment": "right",
+            "keep_ltr": false,
+            "desktop_image_width": "full",
+            "desktop_image_position": "left",
+            "image_overlay_opacity": 40,
+            "text_alignment_mobile": "right",
+            "colors_text": "#ffffff",
+            "gradient_heading_desktop": "",
+            "colors_background": "#000000",
+            "colors_badge_foreground": "#ffffff",
+            "colors_badge_background": "#535975",
+            "colors_button_text": "#000000",
+            "colors_button": "#ffffff",
+            "colors_text_mobile": "#ffffff",
+            "gradient_heading_mobile": "",
+            "colors_background_mobile": "#000000",
+            "colors_badge_foreground_mobile": "#ffffff",
+            "colors_badge_background_mobile": "#535975",
+            "colors_button_text_mobile": "#000000",
+            "colors_button_mobile": "#ffffff"
+          }
+        },
+        "template--18627972890925__518b8ced-997b-408e-84d5-64fe5082a6a1-168102112962a89f2d-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Header_image.jpg",
+            "badge_label": "",
+            "heading": "Join us for coffee",
+            "text": "We would love to have you",
+            "hide_text_on_mobile": false,
+            "button_label": "Order for pick up",
+            "price": "",
+            "link": "",
+            "button_style": "primary",
+            "box_align": "middle-left",
+            "text_alignment": "left",
+            "keep_ltr": false,
+            "desktop_image_width": "full",
+            "desktop_image_position": "left",
+            "image_overlay_opacity": 60,
+            "text_alignment_mobile": "left",
+            "colors_text": "#ffffff",
+            "gradient_heading_desktop": "",
+            "colors_background": "#000000",
+            "colors_badge_foreground": "#ffffff",
+            "colors_badge_background": "#f87171",
+            "colors_button_text": "#121212",
+            "colors_button": "#ffffff",
+            "colors_text_mobile": "#ffffff",
+            "gradient_heading_mobile": "",
+            "colors_background_mobile": "#000000",
+            "colors_badge_foreground_mobile": "#ffffff",
+            "colors_badge_background_mobile": "#f87171",
+            "colors_button_text_mobile": "#000000",
+            "colors_button_mobile": "#ffffff"
+          }
+        },
+        "slide_H693hr": {
+          "type": "slide",
+          "settings": {
+            "badge_label": "Badge label",
+            "heading": "Image slide",
+            "text": "Tell your brand's story through images",
+            "hide_text_on_mobile": false,
+            "button_label": "Button label",
+            "price": "1300",
+            "link": "",
+            "button_style": "primary",
+            "box_align": "middle-center",
+            "text_alignment": "left",
+            "keep_ltr": false,
+            "desktop_image_width": "full",
+            "desktop_image_position": "left",
+            "image_overlay_opacity": 0,
+            "text_alignment_mobile": "center",
+            "colors_text": "#000000",
+            "gradient_heading_desktop": "",
+            "colors_background": "#ffffff",
+            "colors_badge_foreground": "#ffffff",
+            "colors_badge_background": "#f87171",
+            "colors_button_text": "#ffffff",
+            "colors_button": "#000000",
+            "colors_text_mobile": "#000000",
+            "gradient_heading_mobile": "",
+            "colors_background_mobile": "#ffffff",
+            "colors_badge_foreground_mobile": "#ffffff",
+            "colors_badge_background_mobile": "#f87171",
+            "colors_button_text_mobile": "#ffffff",
+            "colors_button_mobile": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "template--18627972890925__518b8ced-997b-408e-84d5-64fe5082a6a1-168102112962a89f2d-1",
+        "template--18627972890925__518b8ced-997b-408e-84d5-64fe5082a6a1-168102112962a89f2d-0",
+        "slide_H693hr"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "large",
+        "slide_height_mobile": "large-mobile",
+        "auto_rotate": false,
+        "change_slides_speed": 9,
+        "enable_pagination_desktop": false,
+        "enable_navigation_desktop": false,
+        "preload": true,
+        "show_text_below": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation_mobile": false,
+        "accessibility_info": "Slideshow about our brand",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "0d643863-a71b-4567-a11d-0b5594aa5fae": {
+      "type": "featured-collection",
+      "custom_css": [],
+      "settings": {
+        "title": "COFFEE",
+        "subtitle": "",
+        "collection": "coffee",
+        "heading_size": "h2",
+        "products_to_show": 6,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "enable_desktop_slider": true,
+        "enable_section_box_layout": false,
+        "color_scheme": "inverse",
+        "image_position_desktop": "left",
+        "image_height": "adapt_product_list",
+        "image_height_mobile": "34",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": true,
+        "enable_compare": false,
+        "enable_quick_view": false,
+        "show_color_swatches": true,
+        "color_swatches_style": "custom",
+        "columns_tablet": "3",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "image_with_text_qD3axt": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_R6AXFi": {
+          "type": "heading",
+          "settings": {
+            "heading": "Visit the lofty Roasting works & bakery for fresh roasted coffee,  scratch made pastry, delicious breakfast and lunch offering and the best view on the coast highway",
+            "heading_size": "h2",
+            "enable_bold_heading": true
+          }
+        },
+        "text_gtMXwD": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "button_8cHqiM": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style": "solid"
+          }
+        }
+      },
+      "block_order": [
+        "heading_R6AXFi",
+        "text_gtMXwD",
+        "button_8cHqiM"
+      ],
+      "settings": {
+        "grid_layout": "full_bleed",
+        "image": "shopify://shop_images/modelLofty.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "hide_when_empty_image": false,
+        "preload": true,
+        "mobile_content_alignment": "center",
+        "padding_top": 12,
+        "padding_bottom": 36,
+        "color_heading": "#000000",
+        "gradient_heading": "",
+        "color_text": "#ffffff",
+        "color_highlight_text": "#da2127",
+        "color_caption": "#000000",
+        "color_countdown": "#000000",
+        "color_button_text": "#ffffff",
+        "color_button": "#000000",
+        "background_container": "#ffffff",
+        "gradient_background_container": "",
+        "background_section": "#ffffff",
+        "gradient_background_section": "",
+        "enable_parallax_scrolling_effect": true,
+        "overlay_color": "#1e40af"
+      }
+    },
+    "image_banner_KdhM48": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_VrzAVj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Roasted fresh, delivered on your schedule",
+            "size": "h0"
+          }
+        },
+        "text_9ATApX": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "subtitle"
+          }
+        },
+        "buttons_NBmTf6": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Subscribe Now",
+            "button_link_1": "shopify://pages/coffee-subscriptions",
+            "button_style_1": "primary",
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_2": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VrzAVj",
+        "text_9ATApX",
+        "buttons_NBmTf6"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "image": "shopify://shop_images/Sub19.jpg",
+        "image_overlay_opacity": 70,
+        "image_height": "medium",
+        "image_height_mobile": "large-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": false,
+        "enable_parallax_scrolling_effect": false,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": false,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_FKkffn": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_gEK7Va": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DSC00703.png",
+            "icon": "check",
+            "title": "Locations",
+            "text": "<p>Come visit with us at our cafes, whether on the go or pausing for a minute we're here for you</p>",
+            "link_label": "View Locations",
+            "link": "shopify://pages/locations",
+            "button_style": "solid",
+            "card_color_text": "#171717",
+            "color_button_text": "#171717",
+            "color_button": "#ffffff",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        },
+        "column_NcY74L": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Sub6_b8f0db84-a205-4be5-b666-25b81e598444.jpg",
+            "icon": "check",
+            "title": "Coffee Subscription",
+            "text": "<p>You can pick the coffee, quantity and frequency. We roast to order and send you fresh coffee. From the farm to your cup on your schedule.</p>",
+            "link_label": "",
+            "link": "",
+            "button_style": "solid",
+            "card_color_text": "#171717",
+            "color_button_text": "#ffffff",
+            "color_button": "#ffffff",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_gEK7Va",
+        "column_NcY74L"
+      ],
+      "custom_css": [
+        ".multicolumn-card {box-shadow: none; background: #fff !important;}"
+      ],
+      "settings": {
+        "title": "",
+        "subtitle": "",
+        "heading_size": "h1",
+        "media_type": "image",
+        "media_width_desktop": "100",
+        "image_ratio": "landscape",
+        "text_position": "bottom",
+        "columns_desktop": 2,
+        "columns_tablet": 3,
+        "desktop_gap": 30,
+        "auto_fit": false,
+        "column_alignment": "left",
+        "enable_shadow": false,
+        "background_transparent": false,
+        "button_label": "",
+        "button_link": "",
+        "enable_section_box_layout": false,
+        "color_scheme": "inverse",
+        "enable_parallax_scrolling_effect": false,
+        "background_image_overlay_color": "button",
+        "columns_mobile": "1",
+        "mobile_gap": 30,
+        "media_width_mobile": "100",
+        "swipe_on_mobile": false,
+        "text_boxes_border_thickness": 0,
+        "text_boxes_border_opacity": 0,
+        "text_boxes_radius": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "bannervideo_dUCh3F",
+    "collection_list_nw9nyc",
+    "518b8ced-997b-408e-84d5-64fe5082a6a1",
+    "0d643863-a71b-4567-a11d-0b5594aa5fae",
+    "image_with_text_qD3axt",
+    "image_banner_KdhM48",
+    "multicolumn_FKkffn"
+  ]
+}

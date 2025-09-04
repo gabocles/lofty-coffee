@@ -1,0 +1,42 @@
+{% schema %}
+{
+  "name": "Simple Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Simple Section"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Section Content",
+      "default": "<p>This is a simple test section.</p>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Simple Section",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="simple-section">
+  <h2>{{ section.settings.title }}</h2>
+  <div>{{ section.settings.content }}</div>
+</div>
+
+{% stylesheet %}
+.simple-section {
+  /* Add your custom CSS styles here */
+}
+
+/* Additional styles as needed */
+{% endstylesheet %}
+
+{% javascript %}
+// Add any JavaScript specific to your section here
+{% endjavascript %}

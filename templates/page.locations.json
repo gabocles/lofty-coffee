@@ -1,0 +1,457 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_kPrgi6": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_D6NQ7i": {
+          "type": "heading",
+          "settings": {
+            "heading": "Locations",
+            "size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_D6NQ7i"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "image": "shopify://shop_images/Carlsbad_1.png",
+        "image_overlay_opacity": 70,
+        "image_height": "small",
+        "image_height_mobile": "small-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": false,
+        "enable_parallax_scrolling_effect": false,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": false,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "section_width": "full_bleed",
+        "content_alignment": "left",
+        "color_scheme": "inverse",
+        "padding_top": 80,
+        "padding_bottom": 40
+      }
+    },
+    "image_banner_V48y7h": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_MPByKU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Encinitas",
+            "size": "h0"
+          }
+        },
+        "text_yKf6RR": {
+          "type": "text",
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_bLERe9": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_1": "primary",
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_2": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MPByKU",
+        "text_yKf6RR",
+        "buttons_bLERe9"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "full_bleed",
+        "image_overlay_opacity": 20,
+        "image_height": "medium",
+        "image_height_mobile": "medium-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": false,
+        "enable_parallax_scrolling_effect": false,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": true,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "maps_rDN49W": {
+      "type": "maps",
+      "blocks": {
+        "working_time_tP6DKK": {
+          "type": "working_time",
+          "settings": {
+            "title": "Mon - Fri, 6:30am - 4pm"
+          }
+        },
+        "working_time_MgYMLN": {
+          "type": "working_time",
+          "settings": {
+            "title": "Weekends, 7am - 4pm"
+          }
+        }
+      },
+      "block_order": [
+        "working_time_tP6DKK",
+        "working_time_MgYMLN"
+      ],
+      "settings": {
+        "layout": "grid",
+        "title": "Encinitas",
+        "heading_size": "h1",
+        "description": "",
+        "badge": "",
+        "overlapping_content_layout": false,
+        "color_scheme": "background-1",
+        "api_library": "embed",
+        "coordinates": "Lofty Coffee Encinitas",
+        "map_height": 450,
+        "map_zoom": 18,
+        "map_type": "roadmap",
+        "button_label": "View Location",
+        "button_style_secondary": false,
+        "button_link": "shopify://pages/encinitas",
+        "accessibility_info": "Google Maps",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "maps_gQk7eL": {
+      "type": "maps",
+      "blocks": {
+        "working_time_xBinw8": {
+          "type": "working_time",
+          "settings": {
+            "title": "Mon - Fri, 6:30am - 4pm"
+          }
+        },
+        "working_time_qwdtKt": {
+          "type": "working_time",
+          "settings": {
+            "title": "Weekends, 7am - 4pm"
+          }
+        }
+      },
+      "block_order": [
+        "working_time_xBinw8",
+        "working_time_qwdtKt"
+      ],
+      "settings": {
+        "layout": "grid",
+        "title": "Roasting Works",
+        "heading_size": "h1",
+        "description": "<p>Located in Encinitas</p>",
+        "badge": "",
+        "overlapping_content_layout": false,
+        "color_scheme": "",
+        "api_library": "embed",
+        "coordinates": "Lofty Coffee Roasting Works",
+        "map_height": 450,
+        "map_zoom": 18,
+        "map_type": "roadmap",
+        "button_label": "View Location",
+        "button_style_secondary": false,
+        "button_link": "shopify://pages/roasting-works",
+        "accessibility_info": "Google Maps",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "maps_AkRbRw": {
+      "type": "maps",
+      "blocks": {
+        "working_time_wBxkba": {
+          "type": "working_time",
+          "settings": {
+            "title": "Mon - Fri, 6:30am - 4pm"
+          }
+        },
+        "working_time_VMpVTQ": {
+          "type": "working_time",
+          "settings": {
+            "title": "Weekends, 7am - 4pm"
+          }
+        }
+      },
+      "block_order": [
+        "working_time_wBxkba",
+        "working_time_VMpVTQ"
+      ],
+      "settings": {
+        "layout": "grid",
+        "title": "La Costa",
+        "heading_size": "h1",
+        "description": "",
+        "badge": "",
+        "overlapping_content_layout": false,
+        "color_scheme": "",
+        "api_library": "embed",
+        "coordinates": "Lofty Coffee La Costa",
+        "map_height": 450,
+        "map_zoom": 18,
+        "map_type": "roadmap",
+        "button_label": "View Location",
+        "button_style_secondary": false,
+        "button_link": "shopify://pages/la-costa",
+        "accessibility_info": "Google Maps",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "maps_8fYPCF": {
+      "type": "maps",
+      "blocks": {
+        "working_time_Ah9cwn": {
+          "type": "working_time",
+          "settings": {
+            "title": "Mon - Fri, 7am - 4pm"
+          }
+        },
+        "working_time_dKiwgW": {
+          "type": "working_time",
+          "settings": {
+            "title": "Weekends, 7am - 4pm"
+          }
+        }
+      },
+      "block_order": [
+        "working_time_Ah9cwn",
+        "working_time_dKiwgW"
+      ],
+      "settings": {
+        "layout": "grid",
+        "title": "State Street",
+        "heading_size": "h1",
+        "description": "",
+        "badge": "",
+        "overlapping_content_layout": false,
+        "color_scheme": "",
+        "api_library": "embed",
+        "coordinates": "Lofty Coffee State Street",
+        "map_height": 450,
+        "map_zoom": 18,
+        "map_type": "roadmap",
+        "button_label": "View Location",
+        "button_style_secondary": false,
+        "button_link": "shopify://pages/carlsbad",
+        "accessibility_info": "Google Maps",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "maps_Hxh37a": {
+      "type": "maps",
+      "blocks": {
+        "working_time_TR7GBX": {
+          "type": "working_time",
+          "settings": {
+            "title": "Mon - Fri, 6:30am - 4pm"
+          }
+        },
+        "working_time_BF6d68": {
+          "type": "working_time",
+          "settings": {
+            "title": "Weekends, 7am - 4pm"
+          }
+        }
+      },
+      "block_order": [
+        "working_time_TR7GBX",
+        "working_time_BF6d68"
+      ],
+      "settings": {
+        "layout": "grid",
+        "title": "Little Italy",
+        "heading_size": "h1",
+        "description": "",
+        "badge": "",
+        "overlapping_content_layout": false,
+        "color_scheme": "",
+        "api_library": "embed",
+        "coordinates": "Lofty Coffee Little Italy",
+        "map_height": 450,
+        "map_zoom": 18,
+        "map_type": "roadmap",
+        "button_label": "View Location",
+        "button_style_secondary": false,
+        "button_link": "shopify://pages/little-italy-cafe-and-bakery",
+        "accessibility_info": "Google Maps",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "maps_kgCbCb": {
+      "type": "maps",
+      "blocks": {
+        "working_time_4RKtK6": {
+          "type": "working_time",
+          "settings": {
+            "title": "Mon - Fri, 6:30am - 4pm"
+          }
+        },
+        "working_time_Xa4UrX": {
+          "type": "working_time",
+          "settings": {
+            "title": "Weekends, 7am - 4pm"
+          }
+        }
+      },
+      "block_order": [
+        "working_time_4RKtK6",
+        "working_time_Xa4UrX"
+      ],
+      "settings": {
+        "layout": "grid",
+        "title": "Solana Beach",
+        "heading_size": "h1",
+        "description": "",
+        "badge": "",
+        "overlapping_content_layout": false,
+        "color_scheme": "",
+        "api_library": "embed",
+        "coordinates": "Lofty Coffee Solana Beach",
+        "map_height": 450,
+        "map_zoom": 18,
+        "map_type": "roadmap",
+        "button_label": "View Location",
+        "button_style_secondary": false,
+        "button_link": "shopify://pages/solana-beach",
+        "accessibility_info": "Google Maps",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "map_locations_VVXkqe": {
+      "type": "map-locations",
+      "blocks": {
+        "location_KxU9JM": {
+          "type": "location",
+          "settings": {
+            "location_name": "Solana Beach",
+            "location_address": "132 S Cedros Ave, Solana Beach, CA 92075"
+          }
+        },
+        "location_JFmqKK": {
+          "type": "location",
+          "settings": {
+            "location_name": "",
+            "location_address": ""
+          }
+        },
+        "location_GLHmh9": {
+          "type": "location",
+          "settings": {
+            "location_name": "",
+            "location_address": ""
+          }
+        }
+      },
+      "block_order": [
+        "location_KxU9JM",
+        "location_JFmqKK",
+        "location_GLHmh9"
+      ],
+      "disabled": true,
+      "settings": {
+        "map_title": "Our Locations"
+      }
+    },
+    "instagram_feed_jUyWHJ": {
+      "type": "instagram-feed",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "access_token": "IGQWRQejJiNGcyWjgwX2xhSElScW9HQjJVMmRzWGM0cThrOF9nN0xjVHNqV3NvenpuNm0xN3pKMjhkaGJSLW15a0lCODZA1emxWNDJCZAXVmWEdneEFYc3dlUmFTcGsyOTkzdnlmWkdFS3lIY3p6a3lmMUlYbGMtOXMZD",
+        "username": "loftycoffeeco",
+        "limit": "6",
+        "title": "Follow Along"
+      }
+    }
+  },
+  "order": [
+    "image_banner_kPrgi6",
+    "main",
+    "image_banner_V48y7h",
+    "maps_rDN49W",
+    "maps_gQk7eL",
+    "maps_AkRbRw",
+    "maps_8fYPCF",
+    "maps_Hxh37a",
+    "maps_kgCbCb",
+    "map_locations_VVXkqe",
+    "instagram_feed_jUyWHJ"
+  ]
+}

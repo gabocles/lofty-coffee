@@ -1,0 +1,149 @@
+{% comment %}
+  bannervideo.liquid
+  Description: Section for displaying a fullscreen video with an overlay heading, subheading, image, and button
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "Banner Video",
+  "settings": [
+    {
+      "type": "text",
+      "id": "vimeo_video_id",
+      "label": "Vimeo Video ID",
+      "info": "Enter the Vimeo Video ID."
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "info": "Enter the text you want to display as the overlay heading."
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "info": "Enter the text you want to display as the subheading."
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link",
+      "info": "Enter the URL the button should link to."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "info": "Enter the text you want to display on the button."
+    },
+    {
+      "type": "image_picker",
+      "id": "heading_image",
+      "label": "Heading Image",
+      "info": "Select an image to display in the heading area."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Banner Video",
+      "category": "Sections"
+    }
+  ]
+}
+{% endschema %}
+
+{% assign vimeo_video_id = section.settings.vimeo_video_id %}
+{% assign heading = section.settings.heading %}
+{% assign subheading = section.settings.subheading %}
+{% assign button_link = section.settings.button_link %}
+{% assign button_text = section.settings.button_text %}
+{% assign heading_image = section.settings.heading_image %}
+
+<div class="banner-video">
+  <div class="video-wrapper">
+    <iframe src="https://player.vimeo.com/video/{{ vimeo_video_id }}?muted=1&autoplay=1&loop=1&controls=0&title=0&byline=0&portrait=0" frameborder="0" allowfullscreen></iframe>
+  </div>
+  <div class="overlay">
+    {% if heading_image %}
+      <img src="{{ heading_image | img_url: 'master' }}" alt="Heading Image" class="heading-image">
+    {% endif %}
+    <h2>{{ heading }}</h2>
+    <h3>{{ subheading }}</h3>
+    {% if button_link != "" %}
+      <a href="{{ button_link }}" class="btn hero-btn">{{ button_text }}</a>
+    {% endif %}
+  </div>
+</div>
+
+<style>
+.banner-video {
+  position: relative;
+  width: 100%;
+}
+
+.video-wrapper {
+  position: relative;
+}
+
+.video-wrapper::before {
+  content: "";
+  display: block;
+  padding-top: 56.25%; /* 16:9 aspect ratio */
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  z-index: 1;
+  width: 90%; /* Adjust as needed */
+  max-width: 600px; /* Example maximum width */
+}
+
+.heading-image {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1em; /* Example margin using em unit */
+}
+
+.overlay h2 {
+  font-size: 3em; /* Example font size using em unit */
+  margin-bottom: .15em; /* Example margin using em unit */
+  color: #fff;
+}
+
+.overlay h3 {
+  font-size: 1.5em; /* Example font size using em unit */
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: .25em; /* Example margin using em unit */
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5em 1em; /* Example padding using em unit */
+  background-color: #fff;
+  color: #000; /* Change button text color to black */
+  text-decoration: none;
+  border-radius: 1px;
+  font-size: 1em; /* Example font size using em unit */
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+</style>

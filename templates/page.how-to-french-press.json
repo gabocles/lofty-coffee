@@ -1,0 +1,223 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "section_width": "full_bleed",
+        "content_alignment": "left",
+        "color_scheme": "inverse",
+        "padding_top": 80,
+        "padding_bottom": 40
+      }
+    },
+    "image_banner_tP8jgH": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_gAnzPd": {
+          "type": "heading",
+          "settings": {
+            "heading": "French Press DIY",
+            "size": "h0"
+          }
+        },
+        "text_hfBCiJ": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gAnzPd",
+        "text_hfBCiJ"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "image": "shopify://shop_images/french-press.jpg",
+        "image_overlay_opacity": 50,
+        "image_height": "small",
+        "image_height_mobile": "small-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": true,
+        "enable_parallax_scrolling_effect": true,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": false,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "banner_grid_kQQfn6": {
+      "type": "banner-grid",
+      "blocks": {
+        "promotion_banner_fmtHcf": {
+          "type": "promotion-banner",
+          "settings": {
+            "image": "shopify://shop_images/subscriptions500_ccd78a28-7b51-4394-b82b-8ba7bd68e5e3.jpg",
+            "image_overlay_opacity": 70,
+            "heading": "THE BASICS",
+            "heading_size": "h2",
+            "text": "<strong>Water/Coffee Brew Ratio:</strong> 15g water : 1 gram coffee</br><strong>Water Temp: </strong>200F</br><strong>Brew Time: </strong>4 minutes</br><strong>Grind: </strong>Coarse",
+            "text_style": "body",
+            "button_label": "",
+            "button_style": "primary",
+            "badge": "",
+            "badge_style": "box",
+            "url": "",
+            "enable_parallax_scrolling_effect": false,
+            "desktop_column": 2,
+            "desktop_row": 1,
+            "desktop_content_position": "middle-center",
+            "desktop_narrow_content": false,
+            "elements_gap_desktop": "1.5",
+            "image_height_mobile": "medium-mobile",
+            "mobile_content_alignment": "center",
+            "elements_gap_mobile": "1.5",
+            "color_text": "#ffffff",
+            "color_gradient_heading": "",
+            "color_button_text": "#ffffff",
+            "color_button": "#2563eb",
+            "color_badge": "#ffffff"
+          }
+        },
+        "promotion_video_edE8mC": {
+          "type": "promotion-video",
+          "settings": {
+            "cover_image": "shopify://shop_images/french-press.jpg",
+            "video_url": "https://www.youtube.com/watch?v=rSyOL6KXCC8&embeds_referring_euri=https%3A%2F%2Floftycoffee.com%2F&source_ve_path=Mjg2NjY&feature=emb_logo&themeRefresh=1",
+            "description": "",
+            "autoplay": false,
+            "enable_controls": true,
+            "enable_video_looping": true,
+            "desktop_column": 2,
+            "desktop_row": 2,
+            "image_height_mobile": "medium-mobile"
+          }
+        },
+        "promotion_banner_kaCpef": {
+          "type": "promotion-banner",
+          "settings": {
+            "image": "shopify://shop_images/L1080169_2low_7c4e1780-9d98-40bf-90b1-e1fbfa13a9b9.jpg",
+            "image_overlay_opacity": 80,
+            "heading": "THINGS YOU'LL NEED",
+            "heading_size": "h2",
+            "text": "French Press</br>600 grams of pure, clean water</br>36 grams of coarse ground coffee</br>Burr grinder</br>Scale</br>Timer</br>Kettle</br>Plate",
+            "text_style": "body",
+            "button_label": "",
+            "button_style": "primary",
+            "badge": "",
+            "badge_style": "box",
+            "url": "",
+            "enable_parallax_scrolling_effect": false,
+            "desktop_column": 2,
+            "desktop_row": 1,
+            "desktop_content_position": "middle-center",
+            "desktop_narrow_content": false,
+            "elements_gap_desktop": "1.5",
+            "image_height_mobile": "medium-mobile",
+            "mobile_content_alignment": "center",
+            "elements_gap_mobile": "1.5",
+            "color_text": "#ffffff",
+            "color_gradient_heading": "",
+            "color_button_text": "#ffffff",
+            "color_button": "#2563eb",
+            "color_badge": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "promotion_banner_fmtHcf",
+        "promotion_video_edE8mC",
+        "promotion_banner_kaCpef"
+      ],
+      "settings": {
+        "layout": "grid",
+        "desktop_row_height": 30,
+        "desktop_gap": 30,
+        "mobile_gap": 10,
+        "hide_when_empty_content": true,
+        "enable_section_box_layout": false,
+        "media_border_thickness": 1,
+        "media_border_opacity": 5,
+        "media_radius": 15,
+        "enable_shadow": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_FKgMQz": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "",
+        "subtitle": "",
+        "collection": "french-press",
+        "heading_size": "h1",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": false,
+        "enable_desktop_slider": false,
+        "enable_section_box_layout": false,
+        "color_scheme": "inverse",
+        "image_position_desktop": "left",
+        "image_height": "adapt_product_list",
+        "image_height_mobile": "34",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": true,
+        "enable_compare": true,
+        "enable_quick_view": true,
+        "show_color_swatches": true,
+        "color_swatches_style": "custom",
+        "columns_tablet": "3",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_tP8jgH",
+    "banner_grid_kQQfn6",
+    "featured_collection_FKgMQz"
+  ]
+}

@@ -1,0 +1,169 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer Group",
+  "sections": {
+    "048623a6-08ae-48a7-aab7-6b7a6888bec3": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "height": 40
+      }
+    },
+    "4e078c05-1639-42a5-afa3-cafcfb09f9ef": {
+      "type": "newsletter",
+      "blocks": {
+        "sections--18627971875117__4e078c05-1639-42a5-afa3-cafcfb09f9ef-16843368904683bb0d-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Newsletter",
+            "heading_size": "h1"
+          }
+        },
+        "sections--18627971875117__4e078c05-1639-42a5-afa3-cafcfb09f9ef-16843368904683bb0d-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": ""
+          }
+        },
+        "sections--18627971875117__4e078c05-1639-42a5-afa3-cafcfb09f9ef-16843368904683bb0d-2": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sections--18627971875117__4e078c05-1639-42a5-afa3-cafcfb09f9ef-16843368904683bb0d-0",
+        "sections--18627971875117__4e078c05-1639-42a5-afa3-cafcfb09f9ef-16843368904683bb0d-1",
+        "sections--18627971875117__4e078c05-1639-42a5-afa3-cafcfb09f9ef-16843368904683bb0d-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "grid_layout": "stretched_grid",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "center",
+        "enable_section_box_layout": false,
+        "color_scheme": "inverse",
+        "background_image_section": "shopify://shop_images/IMG_7792_66337cb5-ac0b-4534-bcf3-cd4a7c9e9c26.jpg",
+        "enable_parallax_scrolling_effect": true,
+        "colors_text": "#ffffff",
+        "colors_input": "#64748b",
+        "overlay_color": "#0e0e0e",
+        "mobile_content_alignment": "left",
+        "padding_top": 60,
+        "padding_bottom": 76
+      }
+    },
+    "instagram_feed_VQK6jN": {
+      "type": "instagram-feed",
+      "disabled": true,
+      "custom_css": [
+        "#instagram-feed {padding-top: 55px; margin-bottom: 25px;}"
+      ],
+      "settings": {
+        "access_token": "IGQWRQejJiNGcyWjgwX2xhSElScW9HQjJVMmRzWGM0cThrOF9nN0xjVHNqV3NvenpuNm0xN3pKMjhkaGJSLW15a0lCODZA1emxWNDJCZAXVmWEdneEFYc3dlUmFTcGsyOTkzdnlmWkdFS3lIY3p6a3lmMUlYbGMtOXMZD",
+        "username": "loftycoffeeco",
+        "limit": "4",
+        "title": "Follow Along"
+      }
+    },
+    "172289979769d0156f": {
+      "type": "apps",
+      "blocks": {
+        "instagram_feed_instafeed_rptr_raptor_instagram_eBdBzN": {
+          "type": "shopify://apps/instagram-feed-instafeed-rptr/blocks/raptor-instagram/557ff51a-dc31-4dee-a7df-4610643fa410",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "instagram_feed_instafeed_rptr_raptor_instagram_eBdBzN"
+      ],
+      "custom_css": [
+        "#rap__med__instagram {margin-bottom: 30px;}"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "7056314e-d7b8-4459-b2d2-281a90976c0a": {
+          "type": "store_information",
+          "settings": {
+            "heading": "",
+            "address": "",
+            "phone": "(760) 230-6747",
+            "email": "",
+            "footer_logo_enable": true,
+            "footer_logo": "shopify://shop_images/Lofty_Color_Logo.svg",
+            "footer_logo_width": 140,
+            "footer_logo_alignment": "left"
+          }
+        },
+        "footer-1": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop",
+            "menu": "shop"
+          }
+        },
+        "footer-0": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Locations",
+            "menu": "locations-submenu"
+          }
+        },
+        "e1a58367-ad23-47c0-adf6-953cfbd41867": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Subscriptions",
+            "menu": "subscriptions"
+          }
+        }
+      },
+      "block_order": [
+        "7056314e-d7b8-4459-b2d2-281a90976c0a",
+        "footer-1",
+        "footer-0",
+        "e1a58367-ad23-47c0-adf6-953cfbd41867"
+      ],
+      "custom_css": [
+        "footer {margin-top: 30px;}"
+      ],
+      "settings": {
+        "color_scheme": "inverse",
+        "color_scheme_bottom": "inverse",
+        "bottom_links": "footer",
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "enable_follow_on_shop": false,
+        "enable_collapse": true,
+        "open_first_collapsible_row": true,
+        "margin_top": 52,
+        "margin_top_pages": "none",
+        "padding_top": 52
+      }
+    }
+  },
+  "order": [
+    "048623a6-08ae-48a7-aab7-6b7a6888bec3",
+    "4e078c05-1639-42a5-afa3-cafcfb09f9ef",
+    "instagram_feed_VQK6jN",
+    "172289979769d0156f",
+    "footer"
+  ]
+}

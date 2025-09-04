@@ -1,0 +1,87 @@
+{% comment %}
+  Leaflet Map Section
+  This section displays multiple markers on a Leaflet map.
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "Leaflet Map Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "map_title",
+      "label": "Map Title",
+      "default": "Our Locations"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "location",
+      "name": "Location",
+      "settings": [
+        {
+          "type": "text",
+          "id": "location_name",
+          "label": "Location Name"
+        },
+        {
+          "type": "text",
+          "id": "location_address",
+          "label": "Location Address"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Default",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="leaflet-map-section">
+  <h2>{{ section.settings.map_title }}</h2>
+  <div id="map" style="height: 500px;"></div>
+</div>
+
+{% stylesheet %}
+.leaflet-map-section {
+  margin-top: 20px;
+}
+
+#map {
+  width: 100%;
+  height: 500px;
+}
+{% endstylesheet %}
+
+{% javascript %}
+document.addEventListener('DOMContentLoaded', function() {
+  var map = L.map('map').setView([0, 0], 2); // Default center and zoom if no markers
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  {% for block in section.blocks %}
+    var locationName = '{{ block.settings.location_name }}';
+    var locationAddress = '{{ block.settings.location_address }}';
+
+    fetch('https://nominatim.openstreetmap.org/search?format=json&q=' + encodeURIComponent(locationAddress))
+      .then(response => response.json())
+      .then(data => {
+        if (data.length > 0) {
+          var lat = data[0].lat;
+          var lon = data[0].lon;
+          L.marker([lat, lon]).addTo(map)
+            .bindPopup(locationName)
+            .openPopup();
+        } else {
+          console.error('Location not found for: ' + locationAddress);
+        }
+      })
+      .catch(error => console.error('Error fetching location:', error));
+  {% endfor %}
+});
+{% endjavascript %}

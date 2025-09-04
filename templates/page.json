@@ -1,0 +1,99 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "section_width": "full_bleed",
+        "content_alignment": "left",
+        "color_scheme": "inverse",
+        "padding_top": 80,
+        "padding_bottom": 40
+      }
+    },
+    "collapsible_content_ViQLEi": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_AXUUML": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "emoji_happy",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_MKVmBU": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "From the Kitchen",
+            "icon": "home",
+            "row_content": "<p><strong>Acai</strong> | Has blank blank blank | $220</p><p><strong>Acai</strong> | Has blank blank blank | $220</p><p><strong>Acai</strong> | Has blank blank blank | $220</p><p><strong>Acai</strong> | Has blank blank blank | $220</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_gY9ydc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "From the tap",
+            "icon": "zoom_in",
+            "row_content": "<p><strong>Acai</strong> | Has blank blank blank | $220</p><p><strong>Acai</strong> | Has blank blank blank | $220</p><p><strong>Acai</strong> | Has blank blank blank | $220</p><p><strong>Acai</strong> | Has blank blank blank | $220</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_AXUUML",
+        "collapsible_row_MKVmBU",
+        "collapsible_row_gY9ydc"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "title": "Menu",
+        "subtitle": "View Menu Below",
+        "heading_size": "h1",
+        "enable_section_box_layout": false,
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "hide_image_on_mobile": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "instagram_feed_CKYzJm": {
+      "type": "instagram-feed",
+      "disabled": true,
+      "settings": {
+        "access_token": "IGQWRQejJiNGcyWjgwX2xhSElScW9HQjJVMmRzWGM0cThrOF9nN0xjVHNqV3NvenpuNm0xN3pKMjhkaGJSLW15a0lCODZA1emxWNDJCZAXVmWEdneEFYc3dlUmFTcGsyOTkzdnlmWkdFS3lIY3p6a3lmMUlYbGMtOXMZD",
+        "username": "loftycoffeeco",
+        "limit": "6"
+      }
+    },
+    "shogun-helper": {
+      "type": "shogun-helper",
+      "settings": {}
+    },
+    "shogun-optimizer": {
+      "type": "shogun-optimizer",
+      "settings": {}
+    }
+  },
+  "order": [
+    "shogun-helper",
+    "main",
+    "collapsible_content_ViQLEi",
+    "instagram_feed_CKYzJm",
+    "shogun-optimizer"
+  ]
+}

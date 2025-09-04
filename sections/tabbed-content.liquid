@@ -1,0 +1,237 @@
+{% comment %}
+  Tabbed Content Section
+  This section allows for creating tabbed content with dynamic tabs and content blocks.
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "Tabbed Content v4",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Tabbed Content"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tab",
+      "name": "Tab",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tab_title",
+          "label": "Tab Title"
+        },
+        {
+          "type": "richtext",
+          "id": "tab_content",
+          "label": "Tab Content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tabbed Content",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+.tabbed-content-section {
+  margin-top: 20px;
+  margin: 0 auto;
+  max-width: 1024px;
+}
+
+.tabbed-content-tabs {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tab-button {
+  background-color: #f1f1f1;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: background-color 0.3s;
+  font-size: 17px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.tab-button:hover {
+  background-color: #ddd;
+}
+
+.tab-button.active {
+  background-color: #ccc;
+}
+
+.tab-content {
+  display: none;
+  padding: 6px 12px;
+  border-top: none;
+}
+
+/* Show the first tab content by default */
+.tab-content:first-child {
+  display: block;
+}
+
+     .tabbed-content-section .tab-heading-style {
+            position: relative;
+            z-index: 1;
+            background-color: white; /* Optional: to make text background white */
+            padding: 0 10px;
+            padding-top:42px;
+        }
+        
+        .tabbed-content-section .tab-heading-style::before,
+        .tabbed-content-section .tab-heading-style::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            transform: translateY(-20%);
+            height: 100%;
+            width: 100px; /* Adjust as needed */
+            background-size: cover;
+            background-repeat: no-repeat;
+            z-index: -1;
+        }
+        
+        .tabbed-content-section .tab-heading-style::before {
+            left: 25%; /* Adjust to position the image */
+            background-image: url('https://cdn.shopify.com/s/files/1/2758/0300/files/Left_Side.svg?v=1722555315'); /* Left background image */
+            background-repeat:no-repeat;
+          background-position:center;
+          background-size:contain;
+        }
+        
+        .tabbed-content-section .tab-heading-style::after {
+            right: 25%; /* Adjust to position the image */
+            background-image: url('https://cdn.shopify.com/s/files/1/2758/0300/files/Right_Side.svg?v=1722555316'); /* Right background image */
+                   background-repeat:no-repeat;
+          background-position:center;
+          background-size:contain;
+        }
+
+  
+        .tabbed-content-tabs {
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid black;
+        }
+
+        .tab-button {
+            background-color: black;
+            color: white;
+            border: 1px solid transparent;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 6px 6px 0 0;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            margin: 0 2px; /* Overlap the borders */
+        }
+
+        .tab-button:hover {
+            background-color: #333;
+        }
+
+        .tab-button.active {
+            background-color: white;
+            color: black;
+            border: 1px solid black;
+            border-bottom: 1px solid white; /* Hide bottom border of the active button */
+        }
+
+        @media (max-width: 768px) {
+            .tab-button {
+                font-size: 1em;
+                padding: 10px 20px;
+            }
+                .tabbed-content-section .tab-heading-style::before,
+        .tabbed-content-section .tab-heading-style::after {
+          display:none;
+        }
+       .tab-button {
+        font-size: 0.9em;
+        padding: 8px 15px;
+        display: block;
+        width: 90%;
+        border-bottom: solid 1px #000;
+        margin-bottom: 4px;
+            }
+
+      .tab-button.active {
+        border-bottom: solid 1px #000;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .tab-button {
+                font-size: 0.9em;
+                padding: 8px 15px;
+            }
+        }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  function openTab(evt, tabId) {
+    var i, tabcontent, tablinks;
+    tabcontent = document.getElementsByClassName("tab-content");
+    for (i = 0; i < tabcontent.length; i++) {
+      tabcontent[i].style.display = "none";
+    }
+    tablinks = document.getElementsByClassName("tab-button");
+    for (i = 0; i < tablinks.length; i++) {
+      tablinks[i].classList.remove("active");
+    }
+    var tabElement = document.getElementById(tabId);
+    if (tabElement) {
+      tabElement.style.display = "block";
+      evt.currentTarget.classList.add("active");
+    }
+  }
+
+  // Open the first tab by default
+  var firstTabButton = document.querySelector('.tab-button');
+  if (firstTabButton) {
+    firstTabButton.classList.add('active');
+    var firstTabId = firstTabButton.getAttribute('data-tab-id');
+    document.getElementById(firstTabId).style.display = 'block';
+  }
+
+  // Event listeners for dynamic tabs
+  var tabButtons = document.querySelectorAll('.tab-button');
+  tabButtons.forEach(function(button) {
+    button.addEventListener('click', function(event) {
+      var tabId = button.getAttribute('data-tab-id');
+      openTab(event, tabId);
+    });
+  });
+});
+</script>
+
+<div class="tabbed-content-section">
+  <h2 class="tab-heading-style" style="text-align:center;">{{ section.settings.title }}</h2>
+  <div class="tabbed-content-tabs">
+    {% for block in section.blocks %}
+      <button class="tab-button" data-tab-id="tab-{{ block.id }}">{{ block.settings.tab_title }}</button>
+    {% endfor %}
+  </div>
+  <div class="tabbed-content-contents">
+    {% for block in section.blocks %}
+      <div id="tab-{{ block.id }}" class="tab-content">
+        {{ block.settings.tab_content }}
+      </div>
+    {% endfor %}
+  </div>
+</div>

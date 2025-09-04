@@ -1,0 +1,299 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "section_width": "full_bleed",
+        "content_alignment": "left",
+        "color_scheme": "inverse",
+        "padding_top": 80,
+        "padding_bottom": 40
+      }
+    },
+    "image_banner_hPpqKb": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_TxV4mY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Boutique, Coffee Roaster",
+            "size": "h0"
+          }
+        },
+        "text_T3cTbU": {
+          "type": "text",
+          "settings": {
+            "text": "Located in Beautiful Encinitas, California",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TxV4mY",
+        "text_T3cTbU"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "image": "shopify://shop_images/Roasting10.png",
+        "image_overlay_opacity": 60,
+        "image_height": "small",
+        "image_height_mobile": "small-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": false,
+        "enable_parallax_scrolling_effect": false,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": false,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_z39Rik": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ieDKwx": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sourced Globally and Roasted locally",
+            "heading_size": "h1",
+            "enable_bold_heading": true
+          }
+        },
+        "text_QFKAmF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a coffee roaster, our goal is to source the most delicious coffee available. Filling our shelves with coffees that showcase the flavor of their origin allows us to show the variety that the coffee world has to offer. At the same time, traceability of the coffee’s journey from the farm to our roasting works is of equal importance. We seek out farms, co-ops and importers from around the world that grow and transport in a sustainable manner to ensure the quality and consistency of our coffee. Our roast philosophy is simple, find the sweet spot. Every coffee has a different spot in the roast spectrum where it tastes the best. We meticulously refine our roast profiles until we find the recipe that properly balances the coffee's inherent flavors.\"</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ieDKwx",
+        "text_QFKAmF"
+      ],
+      "settings": {
+        "grid_layout": "grid",
+        "image": "shopify://shop_images/CleanShot_2024-08-12_at_17.15.19_2x_a7c52349-79af-44ab-9628-03adfecc6a76.png",
+        "second_image": "shopify://shop_images/Lofty_Coffee_14.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "hide_when_empty_image": true,
+        "preload": false,
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "color_heading": "#000000",
+        "gradient_heading": "",
+        "color_text": "#000000",
+        "color_highlight_text": "#da2127",
+        "color_caption": "#000000",
+        "color_countdown": "#000000",
+        "color_button_text": "#ffffff",
+        "color_button": "#000000",
+        "background_container": "#ffffff",
+        "gradient_background_container": "",
+        "background_section": "#ffffff",
+        "gradient_background_section": "",
+        "enable_parallax_scrolling_effect": true,
+        "overlay_color": "#1e40af"
+      }
+    },
+    "before_after_image_slider_prwXBr": {
+      "type": "before-after-image-slider",
+      "settings": {
+        "section_width": "grid",
+        "title": "",
+        "subtitle": "",
+        "heading_size": "h1",
+        "before_image": "shopify://shop_images/Raw_Beaan_1.png",
+        "after_image": "shopify://shop_images/L1004731_209ae2b4-5415-4490-869f-f70c74b6f8cd.jpg",
+        "image_height": 60,
+        "image_fit": "cover",
+        "before_text": "",
+        "after_text": "",
+        "before_text_position": "top",
+        "after_text_position": "bottom",
+        "text_size": "h1",
+        "enable_section_box_layout": false,
+        "show_content_first_in_desktop": true,
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "center",
+        "mobile_content_alignment": "left",
+        "color_scheme": "inverse",
+        "drag_cursor_foreground": "#000000",
+        "drag_cursor_background": "#ffffff",
+        "before_text_color": "#ffffff",
+        "after_text_color": "#ffffff",
+        "accessibility_info": "Before and after images",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "image_with_text_8M3Kxh": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_hKLxYT": {
+          "type": "heading",
+          "settings": {
+            "heading": "Roasting Philosophy",
+            "heading_size": "h1",
+            "enable_bold_heading": true
+          }
+        },
+        "text_wPVmrx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our roast philosophy is simple, find the sweet spot.  Every coffee has a different spot in the roast spectrum where it tastes the best.</p><p>We meticulously refine our roast profiles until we find the recipe that balances the coffee's inherent flavors. </p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hKLxYT",
+        "text_wPVmrx"
+      ],
+      "settings": {
+        "grid_layout": "grid",
+        "image": "shopify://shop_images/DSC09545.png",
+        "second_image": "shopify://shop_images/DSC09946.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "hide_when_empty_image": false,
+        "preload": false,
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "color_heading": "#000000",
+        "gradient_heading": "",
+        "color_text": "#000000",
+        "color_highlight_text": "#da2127",
+        "color_caption": "#000000",
+        "color_countdown": "#000000",
+        "color_button_text": "#ffffff",
+        "color_button": "#000000",
+        "background_container": "#ffffff",
+        "gradient_background_container": "",
+        "background_section": "#ffffff",
+        "gradient_background_section": "",
+        "enable_parallax_scrolling_effect": true,
+        "overlay_color": "#1e40af"
+      }
+    },
+    "image_banner_VziD8h": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_KN8yJK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Roasted with love in Encinitas Ca.",
+            "size": "h0"
+          }
+        },
+        "buttons_whFD7c": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Order Now",
+            "button_link_1": "shopify://collections/coffee",
+            "button_style_1": "primary",
+            "button_label_2": "Subscribe Now",
+            "button_link_2": "shopify://products/prepaid-coffee-subcriptions",
+            "button_style_2": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_KN8yJK",
+        "buttons_whFD7c"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "image": "shopify://shop_images/DSC01408.png",
+        "image_overlay_opacity": 60,
+        "image_height": "medium",
+        "image_height_mobile": "medium-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": false,
+        "enable_parallax_scrolling_effect": false,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": true,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_hPpqKb",
+    "image_with_text_z39Rik",
+    "before_after_image_slider_prwXBr",
+    "image_with_text_8M3Kxh",
+    "image_banner_VziD8h"
+  ]
+}

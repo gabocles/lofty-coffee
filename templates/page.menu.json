@@ -1,0 +1,117 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "section_width": "full_bleed",
+        "content_alignment": "left",
+        "color_scheme": "inverse",
+        "padding_top": 80,
+        "padding_bottom": 40
+      }
+    },
+    "text_icons_mqBycV": {
+      "type": "text-icons",
+      "blocks": {
+        "text_icon_KJKNEw": {
+          "type": "text-icon",
+          "settings": {
+            "icon": "check",
+            "custom_icon": "shopify://shop_images/Lofty_Color_Logo.svg",
+            "title": "",
+            "subheading": "",
+            "link": "",
+            "open_link_in_new_tab": false
+          }
+        }
+      },
+      "block_order": [
+        "text_icon_KJKNEw"
+      ],
+      "custom_css": [
+        ".text-icons__card:hover .text-icons__card__icon {transform: translate(calc(var(--transform-direction) * 50%), -50%) scale(1);}",
+        ".text-icons {padding: 0;}"
+      ],
+      "settings": {
+        "title": "",
+        "subtitle": "",
+        "heading_size": "h1",
+        "icon_width_desktop": 30,
+        "text_position": "bottom",
+        "enable_heading_in_box": false,
+        "columns_desktop": 1,
+        "columns_tablet": 1,
+        "auto_fit": false,
+        "column_alignment": "center",
+        "highlight_icon": false,
+        "enable_section_box_layout": false,
+        "color_scheme": "inverse",
+        "border_width": 1,
+        "border_opacity": 0,
+        "border_spacing": 0,
+        "highlight_border": false,
+        "border_shape": "square",
+        "blur_background": false,
+        "columns_mobile": "1",
+        "icon_width_mobile": 20,
+        "border_spacing_mobile": 0,
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "tabbed_content_RNbnUy": {
+      "type": "tabbed-content",
+      "blocks": {
+        "tab_MYbrji": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "From the Kitchen",
+            "tab_content": "<h1><strong>POACHED S.L.E.O</strong></h1><h3><strong>THE ENCINITAS</strong></h3><p>Poached S.L.O.E eggs, organic artisan toast, avocado & your choice of spread</p><h3><strong>THE LITTLE ITALY</strong></h3><p>Poached S.L.O.E eggs, butter croissant, heirloom tomato & wilde arugula</p><h3><strong>THE CEDROS (GF)</strong></h3><p>Poached S.L.O.E eggs, heirloom tomato, avocado & chicken sausage</p><h3><strong>THE CARLSBAD</strong></h3><p>Poached S.L.O.E eggs, organic artisan toast, avocado, tater tots & your choice of spread</p><h2></h2><h1><strong>TOASTS</strong></h1><h3><strong>ORGANIC FRENCH TOAST</strong></h3><p>House-made brioche, pure maple syrup, Straus butter & fresh fruit</p><p><em>House-made gluten-free bread available</em></p><h3><strong>FLOWER CHILD</strong></h3><p>Organic artisan toast, almond butter, banana, honey, toasted coconut, sunflower & chia seed</p><p><em>House-made gluten-free bread available</em></p><h3><strong>FLOWER CHILD</strong></h3><p>Organic artisan toast, almond butter, banana, honey, toasted coconut, sunflower & chia seed</p><p><em>House-made gluten-free bread available</em></p><h3><strong>TOASTED QUICKIE (V)</strong></h3><p>Organic artisan toast, avocado, drizzled with EVOO & balsamic glaze, topped with maldon salt</p><p><em>House-made gluten-free bread available</em></p><h3><strong>HUMMUS & AVOCADO TOAST (V)</strong></h3><p>Organic artisan toast, house-made hummus, avocado, heirloom tomato, watermelon radish, sweet onion, microgreens and lemon</p><p><em>House-made gluten-free bread available</em></p><h2><strong>SANDWICHES & WRAPS</strong></h2><h3><strong>SAUSAGE, EGG & CHEDDAR CROISSANT</strong></h3><p>Organic egg, chicken sausage, aged cheddar, arugula & tomato jam</p><h3><strong>TURKEY & AVOCADO CROISSANT</strong></h3><p>Avocado, arugula, oven roasted turkey, Ovalini mozzarella & balsamic glaze</p><h3><strong>THE AMERICAN</strong></h3><p>Artisan multi grain bread, roasted turkey, aged cheddar, dill pickle, sweet onion, mustard aioli & a side of caesar salad</p><p><em>House-made gluten-free bread availabl</em><em><strong>e</strong></em></p><h3><strong>CHIPOTLE CHICKEN WRAP</strong></h3><p>All natural chicken, gem lettuce, sunflower greens, avocado, jicama, sweet onion, lime, house made hummus & chipotle crema wrapped in a spinach tortilla</p><h1><strong>BOWLS</strong></h1><h3><strong>YOGURT, FRUIT & GRANOLA (GF)</strong></h3><p>Organic Straus yogurt & house-made gluten-free granola with fresh fruit</p><p><em>Dairy-free yogurt available</em></p><h3><strong>ORGANIC ACAI BOWL (V,GF)</strong></h3><p>Peanut butter, house-made gluten-free granola, seasonal fresh fruit, cacao nibs, toasted coconut, chia & hemp seeds</p><p><em>Option to sub almond butter</em></p><h3><strong>ARUGULA & ENDIVE BOWL (GF)</strong></h3><p>Organic arugula, red endive, pistachio, fig, goat cheese & house-made cherry balsamic vinaigrette</p><p><em>Option to add avocado or chicken</em></p><h3><strong>SUPERFOOD BOWL (GF)</strong></h3><p>Organic steamed cauliflower, red cabbage, spinach, rainbow carrot, avocado, watermelon radish, chia & sunflower seeds, house-made hummus, & lemon poppy seed dressing</p>"
+          }
+        },
+        "tab_iaCEmG": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "From the Bar",
+            "tab_content": "<p><em>Add ons: Vanilla & Lavender Lemongrass Syrup</em></p><p><em>Substitutions: House-made Almond milk or Organic oat milk</em></p><h1><strong>COFFEE</strong></h1><h3><strong>MORNING DOVE HOUSE COFFEE (ORGANIC)</strong></h3><p>Bottomless - Served until 12pm</p><h3><strong>MANUAL BREW FILTER COFFEE</strong></h3><p>Inquire about seasonal offerings</p><h3><strong>KEEPING IT CLASSY ESPRESSO</strong></h3><ul><li>Espresso</li><li>Long Black</li></ul><p><em>Seasonal single origin espresso available</em></p><h2><strong>ESPRESSO & MILK</strong></h2><ul><li>Macchiato</li><li>Cortado</li><li>Cappuccino</li><li>Flat White</li><li>Latte</li></ul><p></p><h2><strong>COFFEE LIBATIONS</strong></h2><h3><strong>MOCHA</strong></h3><p>House-made chocolate ganache</p><h3><strong>AZTEC MOCHA</strong></h3><p>Dark cacao, cinnamon & cayenne</p><h3><strong>TURKISH LATTE</strong></h3><p>Infused with cardamom & raw sugar</p><h3><strong>SALTED CARAMEL LATTE</strong></h3><p>House-made caramel & fler de sel salt</p><h3><strong>LOFTY-STYLE NOLA</strong></h3><p>Cold brew, chicory & house-made vanilla</p><h3><strong>CLOUDY WITH A CHANCE OF COLD BREW</strong></h3><p>Cold brew, house-made vanilla, shaken heavy cream</p><h3><strong>KYOTO-STYLE COLD BREW</strong></h3><p>Over ice</p><p>Single origin nitro</p><h2><strong>TEA LIBATIONS</strong></h2><h3><strong>HOUSE BREWED CHAI LATTE</strong></h3><p>Indian black tea, organic milk, blue agave & warming spices</p><h3><strong>LONDON FOG</strong></h3><p>Earl grey, house-made vanilla, charcoal dust, organic cream</p><h3><strong>MATCHA, MINT & MILK</strong></h3><p>Matcha, mint, honey, house-made almond milk</p><h3><strong>ORGANIC GOLDEN MILK</strong></h3><p>Turmeric, organic milk, honey, spices</p><h2><strong>LOOSE-LEAF ORGANIC TEA</strong></h2><h3><strong>GREEN TEA</strong></h3><ul><li>Moroccan mint</li><li>Dragon pearl jasmine superior</li><li>Mountain oolong</li></ul><h3><strong>BLACK TEA</strong></h3><ul><li>Earl grey de la creme</li><li>Estate Assam</li><li>Masala Chai</li></ul><h3><strong>HERBAL TEA</strong></h3><ul><li>Chamomile</li><li>Blood orange rooibos</li><li>Hibiscus lemongrass</li></ul><h3><strong>ORGANIC TEA ON ICE</strong></h3><ul><li>Hibiscus & blood orange rooibos</li><li>Moroccan mint</li><li>Black lavender</li></ul>"
+          }
+        },
+        "tab_HjjChX": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "From the Bakery",
+            "tab_content": "<p><em>Made from scratch in our kitchen using the finest quality organic and natural ingredients.</em></p><h3><strong>Butter croissant</strong></h3><h3><strong>Chocolate croissant</strong></h3><h3><strong>Almond croissant</strong></h3><h3><strong>Salted chocolate chunk cookie</strong></h3><h3><strong>Harvest muffin</strong></h3><h3><strong>Savory breakfast scone</strong></h3><h3><strong>Matcha Donut (GF)</strong></h3><h3><strong>Soft lemon cookie (GF)</strong></h3><h3><strong>Banana Nut Loaf (V, GF)</strong></h3><h3><strong>Chocolate chunk oatmeal cookie (V, GF)</strong></h3>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_MYbrji",
+        "tab_iaCEmG",
+        "tab_HjjChX"
+      ],
+      "custom_css": [
+        ".tabbed-content-section {max-width: 960px; margin: 0 auto; padding-top: 25px; padding-bottom: 55px;}",
+        "div .tabbed-content-section .tab-content:first-child {display: block;}"
+      ],
+      "settings": {
+        "title": "Select Menu"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "text_icons_mqBycV",
+    "tabbed_content_RNbnUy"
+  ]
+}

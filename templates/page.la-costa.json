@@ -1,0 +1,655 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "section_width": "full_bleed",
+        "content_alignment": "left",
+        "color_scheme": "inverse",
+        "padding_top": 80,
+        "padding_bottom": 40
+      }
+    },
+    "image_banner_V48y7h": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_MPByKU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lofty Coffee La Costa",
+            "size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MPByKU"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "image": "shopify://shop_images/La_Costa_Location.png",
+        "image_overlay_opacity": 70,
+        "image_height": "small",
+        "image_height_mobile": "small-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": false,
+        "enable_parallax_scrolling_effect": false,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": false,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "maps_gQk7eL": {
+      "type": "maps",
+      "blocks": {
+        "working_time_xBinw8": {
+          "type": "working_time",
+          "settings": {
+            "title": "Mon - Fri, 6:30am - 4pm"
+          }
+        },
+        "working_time_qwdtKt": {
+          "type": "working_time",
+          "settings": {
+            "title": "Weekends, 7am - 4pm"
+          }
+        },
+        "physical_address_JY8xPW": {
+          "type": "physical_address",
+          "settings": {
+            "title": "7740 El Camino Real Unit A, Carlsbad, CA 92009"
+          }
+        }
+      },
+      "block_order": [
+        "working_time_xBinw8",
+        "working_time_qwdtKt",
+        "physical_address_JY8xPW"
+      ],
+      "settings": {
+        "layout": "grid",
+        "title": "Lofty Coffee La Costa",
+        "heading_size": "h1",
+        "description": "",
+        "badge": "",
+        "overlapping_content_layout": false,
+        "color_scheme": "inverse",
+        "api_library": "embed",
+        "coordinates": "Lofty Coffee La Costa",
+        "map_height": 450,
+        "map_zoom": 18,
+        "map_type": "roadmap",
+        "button_label": "",
+        "button_style_secondary": false,
+        "button_link": "",
+        "accessibility_info": "Google Maps",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_content_r4n67L": {
+      "type": "tabbed-content",
+      "blocks": {
+        "tab_cJHihi": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "From the Kitchen",
+            "tab_content": "<h1><strong>POACHED S.L.O.E. EGGS</strong></h1><h3><strong>THE ENCINITAS</strong></h3><p>Poached S.L.O.E eggs, organic artisan toast, avocado & your choice of spread</p><h3><strong>THE LITTLE ITALY</strong></h3><p>Poached S.L.O.E eggs, butter croissant, heirloom tomato & wilde arugula</p><h3><strong>THE CEDROS (GF)</strong></h3><p>Poached S.L.O.E eggs, heirloom tomato, avocado & chicken sausage</p><h3><strong>THE CARLSBAD</strong></h3><p>Poached S.L.O.E eggs, organic artisan toast, avocado, tater tots & your choice of spread</p><h1><strong>TOASTS</strong></h1><h3><strong>ORGANIC FRENCH TOAST</strong></h3><p>House-made brioche, pure maple syrup, Straus butter & fresh fruit</p><p><em>House-made gluten-free bread available</em></p><h3><strong>FLOWER CHILD</strong></h3><p>Organic artisan toast, almond butter, banana, honey, toasted coconut, sunflower & chia seed</p><p><em>House-made gluten-free bread available</em></p><h3><strong>FLOWER CHILD</strong></h3><p>Organic artisan toast, almond butter, banana, honey, toasted coconut, sunflower & chia seed</p><p><em>House-made gluten-free bread available</em></p><h3><strong>TOASTED QUICKIE (V)</strong></h3><p>Organic artisan toast, avocado, drizzled with EVOO & balsamic glaze, topped with maldon salt</p><p><em>House-made gluten-free bread available</em></p><h3><strong>HUMMUS & AVOCADO TOAST (V)</strong></h3><p>Organic artisan toast, house-made hummus, avocado, heirloom tomato, watermelon radish, sweet onion, microgreens and lemon</p><p><em>House-made gluten-free bread available</em></p><h2><strong>SANDWICHES & WRAPS</strong></h2><h3><strong>SAUSAGE, EGG & CHEDDAR CROISSANT</strong></h3><p>Organic egg, chicken sausage, aged cheddar, arugula & tomato jam</p><h3><strong>TURKEY & AVOCADO CROISSANT</strong></h3><p>Avocado, arugula, oven roasted turkey, Ovalini mozzarella & balsamic glaze</p><h3><strong>THE AMERICAN</strong></h3><p>Artisan multi grain bread, roasted turkey, aged cheddar, dill pickle, sweet onion, mustard aioli & a side of caesar salad</p><p><em>House-made gluten-free bread availabl</em><em><strong>e</strong></em></p><h3><strong>CHIPOTLE CHICKEN WRAP</strong></h3><p>All natural chicken, gem lettuce, sunflower greens, avocado, jicama, sweet onion, lime, house made hummus & chipotle crema wrapped in a spinach tortilla</p><h1><strong>BOWLS</strong></h1><h3><strong>YOGURT, FRUIT & GRANOLA (GF)</strong></h3><p>Organic Straus yogurt & house-made gluten-free granola with fresh fruit</p><p><em>Dairy-free yogurt available</em></p><h3><strong>ORGANIC ACAI BOWL (V,GF)</strong></h3><p>Peanut butter, house-made gluten-free granola, seasonal fresh fruit, cacao nibs, toasted coconut, chia & hemp seeds</p><p><em>Option to sub almond butter</em></p><h3><strong>ARUGULA & ENDIVE BOWL (GF)</strong></h3><p>Organic arugula, red endive, pistachio, fig, goat cheese & house-made cherry balsamic vinaigrette</p><p><em>Option to add avocado or chicken</em></p><h3><strong>SUPERFOOD BOWL (GF)</strong></h3><p>Organic steamed cauliflower, red cabbage, spinach, rainbow carrot, avocado, watermelon radish, chia & sunflower seeds, house-made hummus, & lemon poppy seed dressing</p>"
+          }
+        },
+        "tab_4GbBER": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "From the Bar",
+            "tab_content": "<p><em>Add ons: Vanilla & Lavender Lemongrass Syrup</em></p><p><em>Substitutions: House-made Almond milk or Organic oat milk</em></p><h1><strong>COFFEE</strong></h1><h3><strong>MORNING DOVE HOUSE COFFEE (ORGANIC)</strong></h3><p>Bottomless - Served until 12pm</p><h3><strong>MANUAL BREW FILTER COFFEE</strong></h3><p>Inquire about seasonal offerings</p><h3><strong>KEEPING IT CLASSY ESPRESSO</strong></h3><ul><li>Espresso</li><li>Long Black</li></ul><p><em>Seasonal single origin espresso available</em></p><h2><strong>ESPRESSO & MILK</strong></h2><ul><li>Macchiato</li><li>Cortado</li><li>Cappuccino</li><li>Flat White</li><li>Latte</li></ul><h2><strong>COFFEE LIBATIONS</strong></h2><h3><strong>MOCHA</strong></h3><p>House-made chocolate ganache</p><h3><strong>AZTEC MOCHA</strong></h3><p>Dark cacao, cinnamon & cayenne</p><h3><strong>TURKISH LATTE</strong></h3><p>Infused with cardamom & raw sugar</p><h3><strong>SALTED CARAMEL LATTE</strong></h3><p>House-made caramel & fler de sel salt</p><h3><strong>LOFTY-STYLE NOLA</strong></h3><p>Cold brew, chicory & house-made vanilla</p><h3><strong>CLOUDY WITH A CHANCE OF COLD BREW</strong></h3><p>Cold brew, house-made vanilla, shaken heavy cream</p><h3><strong>KYOTO-STYLE COLD BREW</strong></h3><p>Over ice</p><p>Single origin nitro</p><h2><strong>TEA LIBATIONS</strong></h2><h3><strong>HOUSE BREWED CHAI LATTE</strong></h3><p>Indian black tea, organic milk, blue agave & warming spices</p><h3><strong>LONDON FOG</strong></h3><p>Earl grey, house-made vanilla, charcoal dust, organic cream</p><h3><strong>MATCHA, MINT & MILK</strong></h3><p>Matcha, mint, honey, house-made almond milk</p><h3><strong>ORGANIC GOLDEN MILK</strong></h3><p>Turmeric, organic milk, honey, spices</p><h2><strong>LOOSE-LEAF ORGANIC TEA</strong></h2><h3><strong>GREEN TEA</strong></h3><ul><li>Moroccan mint</li><li>Dragon pearl jasmine superior</li><li>Mountain oolong</li></ul><h3><strong>BLACK TEA</strong></h3><ul><li>Earl grey de la creme</li><li>Estate Assam</li><li>Masala Chai</li></ul><h3><strong>HERBAL TEA</strong></h3><ul><li>Chamomile</li><li>Blood orange rooibos</li><li>Hibiscus lemongrass</li></ul><h3><strong>ORGANIC TEA ON ICE</strong></h3><ul><li>Hibiscus & blood orange rooibos</li><li>Moroccan mint</li><li>Black lavender</li></ul>"
+          }
+        },
+        "tab_XXkYPC": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "From the Bakery",
+            "tab_content": "<p><em>Made from scratch in our kitchen using the finest quality organic and natural ingredients.</em></p><h3><strong>Butter croissant</strong></h3><h3><strong>Chocolate croissant</strong></h3><h3><strong>Almond croissant</strong></h3><h3><strong>Salted chocolate chunk cookie</strong></h3><h3><strong>Harvest muffin</strong></h3><h3><strong>Savory breakfast scone</strong></h3><h3><strong>Matcha Donut (GF)</strong></h3><h3><strong>Soft lemon cookie (GF)</strong></h3><h3><strong>Banana Nut Loaf (V, GF)</strong></h3><h3><strong>Chocolate chunk oatmeal cookie (V, GF)</strong></h3>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_cJHihi",
+        "tab_4GbBER",
+        "tab_XXkYPC"
+      ],
+      "settings": {
+        "title": "Menu"
+      }
+    },
+    "gallery_nAytYG": {
+      "type": "gallery",
+      "blocks": {
+        "text_overlay_image_ThpreA": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/la_costa_2.png",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        },
+        "text_overlay_image_f6iGBX": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/salad_1.png",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        },
+        "text_overlay_image_ytrQh8": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/la_costa_1_1.png",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        },
+        "text_overlay_image_zLtmPX": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/Tea.png",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        }
+      },
+      "block_order": [
+        "text_overlay_image_ThpreA",
+        "text_overlay_image_f6iGBX",
+        "text_overlay_image_ytrQh8",
+        "text_overlay_image_zLtmPX"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "flexible_columns_layout": "grid",
+        "columns_desktop": 4,
+        "columns_tablet": "3",
+        "full_width": false,
+        "auto_fit": false,
+        "disable_item_space": false,
+        "enable_section_box_layout": false,
+        "color_scheme": "inverse",
+        "image_ratio": "adapt",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_cFzeER": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_VtYhp7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DSC00650_1.jpg",
+            "icon": "check",
+            "title": "Roasting Works",
+            "text": "",
+            "link_label": "View Location",
+            "link": "shopify://pages/roasting-works",
+            "button_style": "secondary",
+            "card_color_text": "#121212",
+            "color_button_text": "#ffffff",
+            "color_button": "#000000",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        },
+        "column_wmBV4c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DSC01094.jpg",
+            "icon": "check",
+            "title": "La Costa",
+            "text": "",
+            "link_label": "View Location",
+            "link": "shopify://pages/la-costa",
+            "button_style": "secondary",
+            "card_color_text": "#000000",
+            "color_button_text": "#ffffff",
+            "color_button": "#000000",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        },
+        "column_Chtet7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DSC00703.jpg",
+            "icon": "check",
+            "title": "Little Italy",
+            "text": "",
+            "link_label": "View Location",
+            "link": "shopify://pages/little-italy-cafe-and-bakery",
+            "button_style": "secondary",
+            "card_color_text": "#000000",
+            "color_button_text": "#ffffff",
+            "color_button": "#000000",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        },
+        "column_rBEQ7h": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DSC00901_4ea5ae78-9589-4c85-8462-f5e900d6f370.png",
+            "icon": "check",
+            "title": "Solana Beach",
+            "text": "",
+            "link_label": "View Location",
+            "link": "shopify://pages/solana-beach",
+            "button_style": "secondary",
+            "card_color_text": "#000000",
+            "color_button_text": "#ffffff",
+            "color_button": "#000000",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        },
+        "column_8Btwjt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Encinitas.png",
+            "icon": "check",
+            "title": "Encinitas",
+            "text": "",
+            "link_label": "View Location",
+            "link": "shopify://pages/encinitas",
+            "button_style": "secondary",
+            "card_color_text": "#000000",
+            "color_button_text": "#ffffff",
+            "color_button": "#000000",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        },
+        "column_QUBAVX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DSC_0080.webp",
+            "icon": "check",
+            "title": "State Street",
+            "text": "",
+            "link_label": "View Location",
+            "link": "shopify://pages/carlsbad",
+            "button_style": "secondary",
+            "card_color_text": "#000000",
+            "color_button_text": "#ffffff",
+            "color_button": "#000000",
+            "card_color_background": "#ffffff",
+            "card_color_background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_VtYhp7",
+        "column_wmBV4c",
+        "column_Chtet7",
+        "column_rBEQ7h",
+        "column_8Btwjt",
+        "column_QUBAVX"
+      ],
+      "settings": {
+        "title": "Visit Our Other Locations",
+        "subtitle": "",
+        "heading_size": "h1",
+        "media_type": "image",
+        "media_width_desktop": "100",
+        "image_ratio": "square",
+        "text_position": "bottom",
+        "columns_desktop": 3,
+        "columns_tablet": 3,
+        "desktop_gap": 100,
+        "auto_fit": false,
+        "column_alignment": "left",
+        "enable_shadow": false,
+        "background_transparent": false,
+        "button_label": "",
+        "button_link": "",
+        "enable_section_box_layout": false,
+        "color_scheme": "inverse",
+        "enable_parallax_scrolling_effect": false,
+        "background_image_overlay_color": "button",
+        "columns_mobile": "1",
+        "mobile_gap": 30,
+        "media_width_mobile": "100",
+        "swipe_on_mobile": false,
+        "text_boxes_border_thickness": 0,
+        "text_boxes_border_opacity": 0,
+        "text_boxes_radius": 10,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "gallery_qkXCYX": {
+      "type": "gallery",
+      "blocks": {
+        "text_overlay_image_DTJqcb": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/Encinitas_Cafe_4_1.jpg",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        },
+        "text_overlay_image_GzCBTf": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/Encinitas_Cafe_2.jpg",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        },
+        "text_overlay_image_ApjxdK": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/Encinitas_Cafe_3.jpg",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        },
+        "text_overlay_image_69pt9c": {
+          "type": "text-overlay-image",
+          "settings": {
+            "image": "shopify://shop_images/Encinitas_Cafe_1.jpg",
+            "link": "",
+            "keep_ltr": false,
+            "text": "",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium",
+            "heading": "",
+            "heading_size": "h2",
+            "heading_uppercase": false,
+            "button_label": "",
+            "button_style": "primary",
+            "button_size": "normal",
+            "button_pin_bottom": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "heading_color": "#ffffff",
+            "caption_color": "#ffffff",
+            "button_foreground": "#000000",
+            "button_background": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        }
+      },
+      "block_order": [
+        "text_overlay_image_DTJqcb",
+        "text_overlay_image_GzCBTf",
+        "text_overlay_image_ApjxdK",
+        "text_overlay_image_69pt9c"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "flexible_columns_layout": "grid",
+        "columns_desktop": 4,
+        "columns_tablet": "3",
+        "full_width": false,
+        "auto_fit": false,
+        "disable_item_space": false,
+        "enable_section_box_layout": false,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_NHwndM": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_KxFUft": {
+          "type": "heading",
+          "settings": {
+            "heading": "Order For Pick Up",
+            "size": "h0"
+          }
+        },
+        "text_BLeB8U": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_WkmAky": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Order Now",
+            "button_link_1": "https://order.loftycoffee.com/",
+            "button_style_1": "primary",
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_2": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_KxFUft",
+        "text_BLeB8U",
+        "buttons_WkmAky"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "image": "shopify://shop_images/DSC00376.png",
+        "image_overlay_opacity": 70,
+        "image_height": "medium",
+        "image_height_mobile": "medium-mobile",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "keep_ltr": false,
+        "hide_when_empty_image": false,
+        "preload": false,
+        "enable_parallax_scrolling_effect": false,
+        "mobile_content_alignment": "center",
+        "show_text_below_image": true,
+        "color_text": "#ffffff",
+        "gradient_heading_desktop": "",
+        "color_button_text_1": "#000000",
+        "color_button_1": "#ffffff",
+        "color_button_text_2": "#000000",
+        "color_button_2": "#ffffff",
+        "colors_badge_foreground": "#ffffff",
+        "colors_badge_background": "#f87171",
+        "color_countdown_foreground": "#000000",
+        "color_countdown_background": "#ffffff",
+        "color_text_mobile": "#ffffff",
+        "gradient_heading_mobile": "",
+        "color_button_text_1_mobile": "#000000",
+        "color_button_1_mobile": "#ffffff",
+        "color_button_text_2_mobile": "#000000",
+        "color_button_2_mobile": "#ffffff",
+        "colors_badge_foreground_mobile": "#ffffff",
+        "colors_badge_background_mobile": "#f87171",
+        "color_countdown_foreground_mobile": "#000000",
+        "color_countdown_background_mobile": "#ffffff",
+        "background_container_mobile": "#565656",
+        "gradient_background_container_mobile": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_V48y7h",
+    "maps_gQk7eL",
+    "tabbed_content_r4n67L",
+    "gallery_nAytYG",
+    "multicolumn_cFzeER",
+    "gallery_qkXCYX",
+    "image_banner_NHwndM"
+  ]
+}

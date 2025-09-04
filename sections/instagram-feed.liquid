@@ -1,0 +1,179 @@
+{% comment %}
+  Instagram Feed Section
+  This section fetches and displays Instagram posts using the Instagram Basic Display API.
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "Instagram Feed",
+  "settings": [
+    {
+      "type": "text",
+      "id": "access_token",
+      "label": "Instagram Access Token",
+      "info": "Get your Instagram Access Token from the Facebook Developer Portal."
+    },
+    {
+      "type": "text",
+      "id": "username",
+      "label": "Instagram Username",
+      "default": "loftycoffeeco"
+    },
+    {
+      "type": "text",
+      "id": "limit",
+      "label": "Number of Posts",
+      "default": "6"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Follow Along"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Instagram Feed",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+#instagram-feed {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 0 auto;
+  max-width: 1024px;
+  margin-top: 20px;
+}
+
+.instagram-post {
+  overflow: hidden;
+  max-height: 240px;
+}
+
+.instagram-post img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.2s ease-in-out;
+}
+
+.instagram-post:hover img {
+  transform: scale(1.05);
+}
+
+#instagram-feed-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  console.log('Instagram feed script loaded');
+
+  var accessToken = "{{ section.settings.access_token }}";
+  var limit = parseInt("{{ section.settings.limit }}");
+  var title = "{{ section.settings.title }}";
+
+  // Validate limit value
+  if (isNaN(limit) || limit < 1 || limit > 20) {
+    limit = 6; // Default to 6 if invalid or out of range
+  }
+
+  var feedTitle = document.getElementById('instagram-feed-title');
+  if (feedTitle) {
+    feedTitle.textContent = title;
+  }
+
+  var feedContainer = document.getElementById('instagram-feed');
+  feedContainer.innerHTML = ''; // Clear the feed container
+
+  var apiUrl = "https://graph.instagram.com/me/media?fields=id,caption,media_type,media_url,permalink,timestamp&access_token=" + accessToken;
+  var allPosts = [];
+  var postsFetched = 0;
+
+  function fetchPosts(url, retries = 3) {
+    fetch(url)
+      .then(response => {
+        if (!response.ok) {
+          throw new Error('Network response was not ok ' + response.statusText);
+        }
+        return response.json();
+      })
+      .then(data => {
+        console.log('Fetched data:', data); // Log fetched data
+        if (data.data && data.data.length > 0) {
+          var newPosts = data.data.filter(post => post.media_type === "IMAGE");
+          console.log('Filtered new posts:', newPosts); // Log filtered new posts
+          allPosts = allPosts.concat(newPosts);
+
+          // Check if we have reached the desired number of posts
+          if (allPosts.length >= limit) {
+            allPosts.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+            displayPosts(allPosts.slice(0, limit));
+            return;
+          }
+
+          // Handle pagination
+          if (data.paging && data.paging.next) {
+            console.log('Fetching next page:', data.paging.next);
+            fetchPosts(data.paging.next);
+          } else {
+            console.warn('No more pages available. Displaying fetched posts.');
+            allPosts.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+            displayPosts(allPosts.slice(0, limit));
+          }
+        } else {
+          console.warn('No data returned from the Instagram API.');
+        }
+      })
+      .catch(error => {
+        console.error('Error fetching Instagram feed:', error);
+        if (retries > 0) {
+          console.log('Retrying fetch... Attempts left:', retries);
+          setTimeout(() => fetchPosts(url, retries - 1), 1000);
+        }
+      });
+  }
+
+  function displayPosts(posts) {
+    feedContainer.innerHTML = ''; // Clear the feed container
+    posts.forEach(post => {
+      var postLink = document.createElement('a');
+      postLink.href = post.permalink;
+      postLink.target = '_blank';
+
+      var postDiv = document.createElement('div');
+      postDiv.classList.add('instagram-post');
+
+      var postImage = document.createElement('img');
+      postImage.src = post.media_url;
+      postImage.alt = post.caption || 'Instagram Post';
+
+      postImage.onerror = function() {
+        console.error('Failed to load image for post:', post);
+        postDiv.style.display = 'none'; // Hide the post container if image fails to load
+      };
+
+      postLink.appendChild(postImage);
+      postDiv.appendChild(postLink);
+      feedContainer.appendChild(postDiv);
+    });
+
+    // Check if all expected posts are displayed
+    console.log('Displayed posts:', posts.map(post => post.id));
+  }
+
+  fetchPosts(apiUrl);
+});
+</script>
+
+<div id="instagram-feed-title">{{ section.settings.title }}</div>
+<div id="instagram-feed"></div>

@@ -1,0 +1,146 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header Group",
+  "sections": {
+    "announcement_bar_gBhhhC": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_bAQmxM": {
+          "type": "announcement",
+          "settings": {
+            "text": "Order Ahead Now",
+            "link": "https://order.loftycoffee.com/"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_bAQmxM"
+      ],
+      "settings": {
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "color_scheme": "background-2"
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "285909a8-8f88-4414-a5f1-1d926079936b": {
+          "type": "mega_menu_product_type",
+          "settings": {
+            "trigger": "",
+            "title": "Megamenu - Product type column",
+            "position": "first",
+            "item_label": "Column heading",
+            "image_ratio": "circle",
+            "type_1": "Product type name",
+            "type_link_1": "",
+            "type_2": "Product type name",
+            "type_link_2": "",
+            "type_3": "Product type name",
+            "type_link_3": "",
+            "type_4": "Product type name",
+            "type_link_4": "",
+            "type_5": "",
+            "type_link_5": "",
+            "type_6": "",
+            "type_link_6": "",
+            "type_7": "",
+            "type_link_7": "",
+            "type_8": "",
+            "type_link_8": "",
+            "type_9": "",
+            "type_link_9": "",
+            "type_10": "",
+            "type_link_10": ""
+          }
+        },
+        "ed4cddab-febc-4198-92ee-40d8b70c47f9": {
+          "type": "mega_menu_promotion",
+          "settings": {
+            "trigger": "",
+            "title": "Megamenu - Promotion column",
+            "image_ratio": "adapt",
+            "caption": "",
+            "heading_text": "Heading",
+            "subheading": "Subheading",
+            "button_label": "Button",
+            "button_style": "solid",
+            "text_align": "center",
+            "text_position": "2",
+            "link": "",
+            "position": "last",
+            "overlay_text_enable": true,
+            "overlay_opacity": 29,
+            "color_scheme": ""
+          }
+        },
+        "7b2bd184-cb1b-47bf-8695-3f2bc023c78d": {
+          "type": "store_information",
+          "disabled": true,
+          "settings": {
+            "icon": "map",
+            "title": "Store information block",
+            "link": ""
+          }
+        },
+        "3753f6b7-733c-49d7-881c-f8fe4195e49f": {
+          "type": "menu_label",
+          "disabled": true,
+          "settings": {
+            "title": "Subscriptions",
+            "icon": "delivery",
+            "link": "shopify://pages/coffee-subscriptions"
+          }
+        }
+      },
+      "block_order": [
+        "285909a8-8f88-4414-a5f1-1d926079936b",
+        "ed4cddab-febc-4198-92ee-40d8b70c47f9",
+        "7b2bd184-cb1b-47bf-8695-3f2bc023c78d",
+        "3753f6b7-733c-49d7-881c-f8fe4195e49f"
+      ],
+      "custom_css": [
+        ".header__customer-support-region__button:not(.disclosure__button),.header__search {}",
+        ".search__input {padding: 2px 15px; font-size: 18px; min-height: 50px;}",
+        ".header--top-left .header__inline-menu {margin-top: 0;}",
+        ".header__inner {row-gap: 0;}",
+        ".header__submenu .header__menu-item {text-transform: capitalize;}"
+      ],
+      "settings": {
+        "color_scheme": "inverse",
+        "top_color_scheme": "inverse",
+        "logo": "shopify://shop_images/Lofty_Color_Logo.svg",
+        "logo_width": 110,
+        "logo_position": "top-left",
+        "menu": "primary-menu",
+        "show_go_to_link": true,
+        "show_line_separator": true,
+        "enable_sticky_header": true,
+        "sticky_header": "on_scroll_up",
+        "enable_social_links": true,
+        "mobile_logo_position": "center",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "customer_support_region_caption": "",
+        "customer_support_region_global_hotline": "",
+        "enable_transparent_homepage": true,
+        "logo_in_transparent": "shopify://shop_images/Lofty_Logo_White.svg",
+        "text_color_transparent": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_gBhhhC",
+    "header"
+  ]
+}
